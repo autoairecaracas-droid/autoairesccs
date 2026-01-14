@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Aires Caracas | Refrigeración Automotriz</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0b3c5d, #145374);
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header h1 { margin-bottom: 10px; }
+    header p { font-size: 18px; }
+
+    nav {
+      background-color: #06283d;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 { color: #0b3c5d; }
+
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    .cta {
+      background-color: #0b3c5d;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .cta a {
+      background-color: #25d366;
+      color: #fff;
+      padding: 15px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 15px;
+    }
+
+    footer {
+      background-color: #06283d;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25d366;
+      color: #fff;
+      padding: 15px 18px;
+      border-radius: 50%;
+      font-size: 22px;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo-auto-aires-caracas.png" alt="Auto Aires Caracas" style="max-width:120px; margin-bottom:15px;">
+  <h1>Auto Aires Caracas</h1>
+  <p>Más de 10 años de experiencia en refrigeración automotriz</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+  <h2>Servicio Profesional en Aire Acondicionado Automotriz</h2>
+  <p>
+    En <strong>Auto Aires Caracas</strong> somos especialistas en sistemas de aire acondicionado para vehículos.
+    Contamos con más de <strong>10 años de experiencia</strong> ofreciendo soluciones rápidas, confiables y garantizadas.
+  </p>
+</section>
+
+<section id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <div class="servicios">
+    <div class="card">
+      <h3>Venta de Compresores</h3>
+      <p>Compresores nuevos y de alta calidad para vehículos nacionales e importados.</p>
+    </div>
+    <div class="card">
+      <h3>Reparación de Compresores</h3>
+      <p>Diagnóstico y reparación profesional con repuestos garantizados.</p>
+    </div>
+    <div class="card">
+      <h3>Instalación de Evaporadores</h3>
+      <p>Instalación precisa para un óptimo enfriamiento del vehículo.</p>
+    </div>
+    <div class="card">
+      <h3>Instalación de Condensadores</h3>
+      <p>Reemplazo e instalación para mejorar el rendimiento del sistema.</p>
+    </div>
+    <div class="card">
+      <h3>Refrigeración Automotriz Integral</h3>
+      <p>Mantenimiento, revisión de fugas, carga de gas y todo lo relacionado con la refrigeración automotriz.</p>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <h2>Video de Nuestro Trabajo</h2>
+  <p>Mira un breve video de nuestro trabajo en refrigeración automotriz.</p>
+  <div style="max-width:800px; margin:auto; border-radius:12px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    <video controls width="100%" poster="video-preview.jpg">
+      <source src="video-trabajo.mp4" type="video/mp4">
+      Tu navegador no soporta videos.
+    </video>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2>Galería de Trabajos</h2>
+  <p>Algunos de nuestros trabajos en refrigeración y aire acondicionado automotriz.</p>
+  <div class="servicios">
+    <div class="card"><img src="trabajo1.jpg" alt="Reparación de compresor" style="width:100%; border-radius:8px;"><p>Reparación de compresor</p></div>
+    <div class="card"><img src="trabajo2.jpg" alt="Instalación de evaporador" style="width:100%; border-radius:8px;"><p>Instalación de evaporador</p></div>
+    <div class="card"><img src="trabajo3.jpg" alt="Instalación de condensador" style="width:100%; border-radius:8px;"><p>Instalación de condensador</p></div>
+    <div class="card"><img src="trabajo4.jpg" alt="Mantenimiento de aire acondicionado" style="width:100%; border-radius:8px;"><p>Mantenimiento de aire acondicionado</p></div>
+  </div>
+</section>
+
+<section id="nosotros">
+  <h2>¿Quiénes Somos?</h2>
+  <p>
+    Somos una empresa ubicada en Caracas, especializada en aire acondicionado automotriz.
+    Nuestro compromiso es brindar un servicio honesto, eficiente y al mejor precio del mercado.
+  </p>
+</section>
+
+<section id="ubicacion">
+  <h2>Nuestra Ubicación</h2>
+  <p>Estamos ubicados en Caracas para brindarte atención rápida y confiable.</p>
+  <div style="width:100%; height:350px; border-radius:12px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    <iframe 
+      src="https://www.google.com/maps?q=Caracas,Venezuela&output=embed"
+      width="100%" 
+      height="350" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>
+    📍 Caracas, Venezuela<br>
+    📞 Teléfono / WhatsApp: <strong>+58 000-0000000</strong><br>
+    📧 Correo: info@autoairescaracas.com
+  </p>
+</section>
+
+<div class="cta">
+  <h2>¿Necesitas reparar el aire de tu vehículo?</h2>
+  <p>Contáctanos ahora y recibe atención inmediata</p>
+  <a href="https://wa.me/580000000000">Escríbenos por WhatsApp</a>
+</div>
+
+<a class="whatsapp" href="https://wa.me/580000000000">💬</a>
+
+<footer>
+  <p>© 2026 Auto Aires Caracas | Refrigeración Automotriz</p>
+</footer>
+
+</body>
+</html>
